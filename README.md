@@ -24,7 +24,7 @@ The key is `13F99F470D1DED8047781E11FE06EC689335F63E`, and `keys/h3nc4-apt.asc` 
 
 | suite | holds | for |
 | --- | --- | --- |
-| `dreamweaver` | the `dreamweaver-*` packages and the `dwm`, `st` and `dmenu` forks | Debian trixie and Devuan excalibur alike |
+| `dreamweaver` | the `dreamweaver-*` packages, the `dwm`, `st` and `dmenu` forks, and `bibverse` | Debian trixie and Devuan excalibur alike |
 | `ceres` | `xlibre-opt` from xlibre-devuan | Devuan unstable |
 
 The suite is named after the distribution, not after a release, because one build serves both bases: the `dreamweaver-*` packages are `Architecture: all`, and the forks link against libraries that trixie and excalibur share. A codename such as `trixie` reads as Debian alone. `ceres` is Devuan unstable, whose builds would upgrade a stable system past its own release. XLibre's Devuan builds stay in `ceres` for that reason.
