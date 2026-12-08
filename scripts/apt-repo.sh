@@ -50,7 +50,8 @@ for dir in "${incoming}"/*/; do
 
 	(
 		cd "${site}"
-		apt-ftparchive packages "pool/${suite}" >"${binary}/Packages"
+		# A release may also attach arm64 builds, and this index is for one architecture only.
+		apt-ftparchive --arch "${arch}" packages "pool/${suite}" >"${binary}/Packages"
 		gzip -9nk "${binary}/Packages"
 		# Written beside dists/ first, since apt-ftparchive would otherwise hash its own half-written output.
 		apt-ftparchive \
